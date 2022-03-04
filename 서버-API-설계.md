@@ -1,7 +1,5 @@
 ## API 구성도
-
-[졸업프로젝트API.pdf](https://github.com/hyunhyun/2018-grad-project-mobile/files/8183791/API.pdf)
-
+![졸업프로젝트API](https://user-images.githubusercontent.com/18597515/156718026-cb8f49cd-59e4-4cc4-946d-59a3deed8829.jpg)
 ##  API 설계
 ---
 ### root
