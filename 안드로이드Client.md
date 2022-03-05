@@ -26,7 +26,7 @@ _GpsService_- broadcast로 일정시간간격으로 위도경도 broadcast<br>
 _FaceRegister_
 
 ### FCM
-Firebase messaging service 로  외출시 집앞에 누군가 방문하여 사진 찍힌 해당 사진 <br>알림 서버로 부터 전송받아 알림으로 보여줘 해당 알림 클릭시 사진 조회 가능<br>
+Firebase cloud messaging service로 집앞에 방문자 발생시 서버로부터 알림 수신, 알림 클릭시 사진 조회 가능<br>
 _MyFirebaseMessagingService_
 
 ### Timer
